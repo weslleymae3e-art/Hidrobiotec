@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hidrobiotec Caça Vazamentos | Vila Nivi - São Paulo SP</title>
+  <meta name="description" content="Hidrobiotec Caça Vazamentos na Vila Nivi, Zona Norte de São Paulo - SP. Localização precisa de vazamentos sem quebra-quebra, Geofone, infiltração e laudo técnico. Atendimento das 06h às 20h." />
+  <style>
+    :root {
+      --sky: #0284c7;
+      --sky-light: #38bdf8;
+      --sky-soft: #e0f2fe;
+      --sky-bg: #f0f9ff;
+      --navy-text: #0f172a;
+      --slate-text: #475569;
+      --border: #bae6fd;
+      --whatsapp: #16a34a;
+      --whatsapp-bright: #22c55e;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', Roboto, Arial, sans-serif; }
+    body { background: #ffffff; color: var(--navy-text); line-height: 1.6; }
+    a { text-decoration: none; color: inherit; }
+
+    /* Topbar */
+    .topbar {
+      background: var(--sky);
+      color: #ffffff;
+      text-align: center;
+      padding: 9px 16px;
+      font-size: 0.88rem;
+      font-weight: 700;
+    }
+
+    /* Header */
+    header {
+      background: #ffffff;
+      border-bottom: 2px solid var(--sky-soft);
+      padding: 16px 24px;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      box-shadow: 0 2px 12px rgba(2, 132, 199, 0.08);
+    }
+    .nav-container {
+      max-width: 1120px;
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+    }
+    .logo {
+      font-size: 1.38rem;
+      font-weight: 900;
+      letter-spacing: 0.3px;
+      color: var(--navy-text);
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .logo span {
+      background: linear-gradient(135deg, var(--sky), var(--sky-light));
+      color: #ffffff;
+      padding: 5px 11px;
+      border-radius: 8px;
+      font-size: 1rem;
+    }
+    .btn-header {
+      background: var(--whatsapp);
+      color: #ffffff;
+      font-weight: 800;
+      padding: 10px 18px;
+      border-radius: 8px;
+      font-size: 0.92rem;
+      transition: 0.2s;
+    }
+    .btn-header:hover { background: var(--whatsapp-bright); }
+
+    /* Hero */
+    .hero {
+      background: linear-gradient(135deg, #ffffff 0%, var(--sky-bg) 55%, #bae6fd 100%);
+      padding: 64px 24px;
+      border-bottom: 1px solid var(--border);
+    }
+    .hero-inner {
+      max-width: 1120px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 1.2fr 0.8fr;
+      gap: 32px;
+      align-items: center;
+    }
+    .badge-google {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: #ffffff;
+      border: 1px solid var(--border);
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-size: 0.88rem;
+      font-weight: 700;
+      margin-bottom: 18px;
+      color: var(--sky);
+      box-shadow: 0 2px 8px rgba(2, 132, 199, 0.08);
+    }
+    h1 {
+      font-size: 2.45rem;
+      line-height: 1.15;
+      margin-bottom: 16px;
+      font-weight: 900;
+      color: var(--navy-text);
+    }
+    h1 strong { color: var(--sky); }
+    .hero p {
+      color: var(--slate-text);
+      font-size: 1.08rem;
+      margin-bottom: 28px;
+      max-width: 600px;
+    }
+    .cta-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+    }
+    .btn-primary {
+      background: var(--whatsapp);
+      color: #ffffff;
+      font-weight: 800;
+      padding: 15px 26px;
+      border-radius: 10px;
+      font-size: 1.02rem;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      box-shadow: 0 6px 18px rgba(22, 163, 74, 0.25);
+    }
+    .btn-secondary {
+      background: #ffffff;
+      border: 2px solid var(--sky);
+      color: var(--sky);
+      font-weight: 700;
+      padding: 13px 24px;
+      border-radius: 10px;
+      font-size: 1rem;
+    }
+    .hero-card {
+      background: #ffffff;
+      border: 1px solid var(--border);
+      border-top: 5px solid var(--sky-light);
+      border-radius: 16px;
+      padding: 28px;
+      box-shadow: 0 12px 30px rgba(2, 132, 199, 0.1);
+    }
+    .hero-card h3 { font-size: 1.2rem; margin-bottom: 14px; color: var(--navy-text); }
+    .hero-card ul { list-style: none; display: grid; gap: 11px; color: var(--slate-text); font-size: 0.96rem; }
+    .hero-card li::before { content: "✔ "; color: var(--sky); font-weight: bold; }
+
+    /* Sections */
+    section { padding: 60px 24px; max-width: 1120px; margin: 0 auto; }
+    .section-title { text-align: center; margin-bottom: 40px; }
+    .section-title h2 { font-size: 2rem; font-weight: 800; margin-bottom: 8px; color: var(--navy-text); }
+    .section-title p { color: var(--slate-text); }
+
+    /* Services Grid */
+    .grid-services {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+    .card {
+      background: var(--sky-bg);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 24px;
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+    .card:hover {
+      transform: translateY(-4px);
+      background: #ffffff;
+      box-shadow: 0 10px 24px rgba(2, 132, 199, 0.12);
+    }
+    .card-icon {
+      width: 46px;
+      height: 46px;
+      background: #ffffff;
+      border: 1px solid var(--border);
+      color: var(--sky);
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.35rem;
+      margin-bottom: 14px;
+    }
+    .card h3 { font-size: 1.15rem; margin-bottom: 8px; color: var(--navy-text); }
+    .card p { color: var(--slate-text); font-size: 0.95rem; }
+
+    /* Differentials */
+    .diff-box {
+      background: linear-gradient(135deg, var(--sky), var(--sky-light));
+      color: #ffffff;
+      border-radius: 18px;
+      padding: 36px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 24px;
+      text-align: center;
+      box-shadow: 0 12px 28px rgba(2, 132, 199, 0.22);
+    }
+    .diff-item h4 { font-size: 1.85rem; font-weight: 900; }
+    .diff-item p { font-size: 0.96rem; opacity: 0.96; font-weight: 600; }
+
+    /* Location & Hours */
+    .location-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 28px;
+      align-items: center;
+      background: var(--sky-bg);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 28px;
+    }
+    .location-info h3 { font-size: 1.5rem; margin-bottom: 14px; color: var(--navy-text); }
+    .location-info p { color: var(--slate-text); margin-bottom: 10px; font-size: 0.98rem; }
+    .hours-box {
+      background: #ffffff;
+      border-left: 4px solid var(--sky);
+      padding: 14px 16px;
+      border-radius: 10px;
+      margin: 14px 0 20px;
+      box-shadow: 0 2px 8px rgba(2, 132, 199, 0.06);
+    }
+    .hours-box strong { color: var(--sky); display: block; margin-bottom: 4px; }
+    .map-frame {
+      width: 100%;
+      height: 290px;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+    }
+
+    /* Footer */
+    footer {
+      background: var(--sky-bg);
+      border-top: 1px solid var(--border);
+      text-align: center;
+      padding: 28px 16px;
+      color: var(--slate-text);
+      font-size: 0.9rem;
+    }
+
+    /* Floating WhatsApp */
+    .float-wa {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      background: var(--whatsapp);
+      color: #ffffff;
+      font-weight: 800;
+      padding: 14px 20px;
+      border-radius: 999px;
+      box-shadow: 0 8px 24px rgba(22, 163, 74, 0.35);
+      z-index: 200;
+      font-size: 0.95rem;
+    }
+
+    @media (max-width: 768px) {
+      .hero-inner, .location-grid { grid-template-columns: 1fr; }
+      h1 { font-size: 1.9rem; }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="topbar">
+    Atendimento Especializado na Zona Norte - SP • Seg a Sex das 06h às 20h • WhatsApp: (11) 99915-2877
+  </div>
+
+  <header>
+    <div class="nav-container">
+      <div class="logo"><span>💧 HIDROBIOTEC</span> Caça Vazamentos</div>
+      <a class="btn-header" href="https://wa.me/5511999152877?text=Ol%C3%A1!%20Vi%20o%20site%20da%20Hidrobiotec%20e%20preciso%20de%20atendimento%20para%20vazamento." target="_blank">
+        Chamar no WhatsApp
+      </a>
+    </div>
+  </header>
+
+  <div class="hero">
+    <div class="hero-inner">
+      <div>
+        <div class="badge-google">★ Nota 4,5 no Google • Detecção Precisa sem Quebra-Quebra</div>
+        <h1>Localizamos seu <strong>vazamento oculto</strong> com rapidez e precisão</h1>
+        <p>
+          Conta de água alta, umidade na parede ou queda de pressão? A <strong>Hidrobiotec</strong> identifica o ponto exato do vazamento com equipamentos eletrônicos, evitando quebradeira desnecessária no seu imóvel.
+        </p>
+        <div class="cta-group">
+          <a class="btn-primary" href="https://wa.me/5511999152877?text=Ol%C3%A1!%20Gostaria%20de%20solicitar%20um%20or%C3%A7amento%20de%20ca%C3%A7a%20vazamento%20com%20a%20Hidrobiotec." target="_blank">
+            Solicitar Atendimento no WhatsApp
+          </a>
+          <a class="btn-secondary" href="#servicos">Nossos Serviços</a>
+        </div>
+      </div>
+
+      <div class="hero-card">
+        <h3>Por que chamar a Hidrobiotec?</h3>
+        <ul>
+          <li>Detecção eletrônica precisa sem quebrar pisos à toa</li>
+          <li>Atendimento estendido: Segunda a Sexta das 06:00 às 20:00</li>
+          <li>Laudo técnico para abatimento de conta alta (Sabesp)</li>
+          <li>Atendimento residencial, comercial e condomínios</li>
+          <li>Resposta rápida direto pelo WhatsApp</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <section id="servicos">
+    <div class="section-title">
+      <h2>Soluções em Caça Vazamentos e Hidráulica</h2>
+      <p>Tecnologia e experiência para resolver vazamentos de água, esgoto e infiltrações</p>
+    </div>
+
+    <div class="grid-services">
+      <div class="card">
+        <div class="card-icon">📡</div>
+        <h3>Caça Vazamento com Geofone</h3>
+        <p>Localização acústica eletrônica de vazamentos subterrâneos, em pisos, calçadas e paredes com máxima precisão.</p>
+      </div>
+
+      <div class="card">
+        <div class="card-icon">💧</div>
+        <h3>Conta de Água Alta</h3>
+        <p>Inspeção completa da rede de alimentação e cavalete para descobrir vazamentos invisíveis que aumentam sua fatura.</p>
+      </div>
+
+      <div class="card">
+        <div class="card-icon">🧱</div>
+        <h3>Infiltrações e Umidade</h3>
+        <p>Identificação da origem de manchas, mofo e infiltrações em paredes, lajes, banheiros e áreas externas.</p>
+      </div>
+
+      <div class="card">
+        <div class="card-icon">📋</div>
+        <h3>Laudo Técnico para Sabesp</h3>
+        <p>Emissão de relatório técnico comprovando o reparo do vazamento para solicitação de revisão de conta alta.</p>
+      </div>
+
+      <div class="card">
+        <div class="card-icon">🔧</div>
+        <h3>Reparos Hidráulicos</h3>
+        <p>Conserto pontual no local exato do vazamento em tubulações de PVC, cobre, ferro e conexões.</p>
+      </div>
+
+      <div class="card">
+        <div class="card-icon">🏢</div>
+        <h3>Residências, Comércios e Condomínios</h3>
+        <p>Atendimento completo em casas, apartamentos, lojas, galpões e redes hidráulicas condominiais.</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="diff-box">
+      <div class="diff-item">
+        <h4>4,5 ★
